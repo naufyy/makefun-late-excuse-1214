@@ -1,12 +1,15 @@
 import os
 
-TEXT = "I'm late because my bus driver stopped to let a wedding party cross, then applauded with both hands while we all sat there quietly becoming the reception."
+ENTRY = (
+    "A wedding procession blocked the crossing for photos, then the bouquet "
+    "landed on my windshield and everyone made me catch it again."
+)
 
 
 def main():
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(TEXT)
+        f.write(ENTRY + "\n")
 
 
 if __name__ == "__main__":
