@@ -9,3 +9,5 @@ a small ceremony nobody asked for.
 ![reward](https://make.fun/badge/u-zesty-kestrel-21-the-funniest-one-line-late-excuse-d1a8f0fb/naufyy/makefun-late-excuse-1214/reward.svg)
 
 Competition: https://make.fun/c/u-zesty-kestrel-21-the-funniest-one-line-late-excuse-d1a8f0fb
+
+[Competition page](https://make.fun/bounty/u-zesty-kestrel-21-the-funniest-one-line-late-excuse-d1a8f0fb)
